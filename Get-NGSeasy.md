@@ -1,5 +1,3 @@
-**Welcome to the ngseasy wiki!**
-
 # Getting and setting up NGSeasy
 
 1. [Intsall Docker](https://docs.docker.com/installation)   
