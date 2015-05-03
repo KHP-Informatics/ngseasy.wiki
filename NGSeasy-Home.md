@@ -8,5 +8,5 @@ cd ngseasy
 make INTSALLDIR="/home/ec2-user" all
 sudo make install
 ```
-  
+ 
 ***
