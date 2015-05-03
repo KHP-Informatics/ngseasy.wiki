@@ -1,4 +1,7 @@
 # Welcome to the ngseasy wiki!
+
+## Getting and setting up NGSeasy
+
 1. [Intsall Docker](https://docs.docker.com/installation)   
 2. [Install NGSeasy](https://github.com/KHP-Informatics/ngseasy#get-and-install-ngseasy)  
 
