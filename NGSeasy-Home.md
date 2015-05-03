@@ -1,4 +1,4 @@
-** Welcome to the ngseasy wiki!**
+**Welcome to the ngseasy wiki!**
 
 # Getting and setting up NGSeasy
 
